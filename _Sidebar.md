@@ -4,3 +4,7 @@
 - [地图设计](https://github.com/Embraccce/Wisdom-and-Valor-Three-Kingdoms/wiki/%E5%9C%B0%E5%9B%BE%E8%AE%BE%E8%AE%A1)
 - [图鉴系统设计](https://github.com/Embraccce/Wisdom-and-Valor-Three-Kingdoms/wiki/%E5%9B%BE%E9%89%B4%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1)
 - [战斗系统设计](https://github.com/Embraccce/Wisdom-and-Valor-Three-Kingdoms/wiki/%E6%88%98%E6%96%97%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1)
+# 数据图鉴
+- [角色图鉴](https://github.com/Embraccce/Wisdom-and-Valor-Three-Kingdoms/wiki/%E8%A7%92%E8%89%B2%E5%9B%BE%E9%89%B4)
+- [物品图鉴](https://github.com/Embraccce/Wisdom-and-Valor-Three-Kingdoms/wiki/%E7%89%A9%E5%93%81%E5%9B%BE%E9%89%B4)
+- [技能图鉴](https://github.com/Embraccce/Wisdom-and-Valor-Three-Kingdoms/wiki/%E6%8A%80%E8%83%BD%E5%9B%BE%E9%89%B4)
