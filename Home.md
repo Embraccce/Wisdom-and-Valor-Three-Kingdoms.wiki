@@ -21,4 +21,4 @@
 - 增加了[地图设计](https://github.com/Embraccce/Wisdom-and-Valor-Three-Kingdoms/wiki/%E5%9C%B0%E5%9B%BE%E8%AE%BE%E8%AE%A1) 中对于地图样貌的图片描述，以及对于地图中[高度](https://github.com/Embraccce/Wisdom-and-Valor-Three-Kingdoms/wiki/%E5%9C%B0%E5%9B%BE%E8%AE%BE%E8%AE%A1#%E9%AB%98%E5%BA%A6%E5%8F%AF%E9%80%89)的图片描述。
 - 在[战斗系统设计](https://github.com/Embraccce/Wisdom-and-Valor-Three-Kingdoms/wiki/%E6%88%98%E6%96%97%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1) 中添加了对于战斗界面ui设计的图像简要描述。
 ### 2024/5/13
-- 增加了游戏数据设计内容
+- 增加了[游戏数据设计内容](https://github.com/Embraccce/Wisdom-and-Valor-Three-Kingdoms/wiki#%E6%B8%B8%E6%88%8F%E6%95%B0%E6%8D%AE%E8%AE%BE%E8%AE%A1%E5%86%85%E5%AE%B9)
