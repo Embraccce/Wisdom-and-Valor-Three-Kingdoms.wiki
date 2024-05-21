@@ -22,3 +22,5 @@
 - 在[战斗系统设计](https://github.com/Embraccce/Wisdom-and-Valor-Three-Kingdoms/wiki/%E6%88%98%E6%96%97%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1) 中添加了对于战斗界面ui设计的图像简要描述。
 ### 2024/5/13
 - 增加了[游戏数据设计内容](https://github.com/Embraccce/Wisdom-and-Valor-Three-Kingdoms/wiki#%E6%B8%B8%E6%88%8F%E6%95%B0%E6%8D%AE%E8%AE%BE%E8%AE%A1%E5%86%85%E5%AE%B9)，包括[角色图鉴](https://github.com/Embraccce/Wisdom-and-Valor-Three-Kingdoms/wiki/%E8%A7%92%E8%89%B2%E5%9B%BE%E9%89%B4)、[物品图鉴](https://github.com/Embraccce/Wisdom-and-Valor-Three-Kingdoms/wiki/%E7%89%A9%E5%93%81%E5%9B%BE%E9%89%B4)、[技能图鉴](https://github.com/Embraccce/Wisdom-and-Valor-Three-Kingdoms/wiki/%E6%8A%80%E8%83%BD%E5%9B%BE%E9%89%B4)。
+### 2024/5/21
+- 编写了[技能图鉴](https://github.com/Embraccce/Wisdom-and-Valor-Three-Kingdoms/wiki/%E6%8A%80%E8%83%BD%E5%9B%BE%E9%89%B4)的模版
