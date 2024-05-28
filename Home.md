@@ -8,6 +8,8 @@
 游戏中图鉴系统的基本设计。
 - [战斗系统设计](https://github.com/Embraccce/Wisdom-and-Valor-Three-Kingdoms/wiki/%E6%88%98%E6%96%97%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1)
 游戏战斗系统设计。
+- [背景剧情设计](https://github.com/Embraccce/Wisdom-and-Valor-Three-Kingdoms/wiki/%E8%83%8C%E6%99%AF%E5%89%A7%E6%83%85%E8%AE%BE%E5%AE%9A)
+游戏中故事背景和剧情推进设计。
 
 # 游戏数据设计内容
 - [角色图鉴](https://github.com/Embraccce/Wisdom-and-Valor-Three-Kingdoms/wiki/%E8%A7%92%E8%89%B2%E5%9B%BE%E9%89%B4)游戏中出现的人物的具体设定。
